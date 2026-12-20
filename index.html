@@ -5,87 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ROS HARIKI V2</title>
 <style>
-* {box-sizing:border-box}
-body {
-  background:#080808;
-  color:white;
-  font-family:Arial;
-  padding:20px;
-}
-h1 {text-align:center;letter-spacing:3px}
-.panel {
-  background:#171717;
-  border:1px solid #333;
-  border-radius:15px;
-  padding:18px;
-  margin:15px 0;
-}
-.item {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin:18px 0;
-}
-button {
-  background:#292929;
-  color:white;
-  border:1px solid #777;
-  padding:10px 20px;
-  border-radius:9px;
-}
-button.active {
-  background:white;
-  color:black;
-}
-small {color:#999}
+body{background:#080808;color:white;font-family:Arial;padding:20px}
+h1{text-align:center;color:#ff3030}
+.panel{background:#191919;padding:18px;margin:15px 0;border-radius:15px;border:1px solid #444}
+button{background:#292929;color:white;padding:12px;border-radius:9px;border:1px solid #777}
+.item{display:flex;justify-content:space-between;margin:20px 0}
+.active{background:#fff;color:#000}
 </style>
 </head>
 <body>
-
-<h1>ROS HARIKI</h1>
-<p style="text-align:center;color:#aaa">
-VERSION 2.0
-</p>
+<h1>👑 ROS HARIKI</h1>
+<p style="text-align:center">VERSION 2.0</p>
 
 <div class="panel">
 <h3>MAIN CONTROL</h3>
-<div class="item">
-ESP Demo
-<button onclick="toggle(this)">OFF</button>
-</div>
-<div class="item">
-Aim Settings Demo
-<button onclick="toggle(this)">OFF</button>
-</div>
-<div class="item">
-Visual Panel
-<button onclick="toggle(this)">OFF</button>
-</div>
+<div class="item">ESP Demo <button onclick="toggle(this)">OFF</button></div>
+<div class="item">Aim Demo <button onclick="toggle(this)">OFF</button></div>
+<div class="item">Visual Panel <button onclick="toggle(this)">OFF</button></div>
 </div>
 
 <div class="panel">
 <h3>SETTINGS</h3>
-<div class="item">
-Sound
-<button onclick="toggle(this)">OFF</button>
-</div>
-<div class="item">
-Dark Mode
-<button class="active">ON</button>
-</div>
+<div class="item">Sound <button onclick="toggle(this)">OFF</button></div>
+<div class="item">Dark Mode <button class="active">ON</button></div>
 </div>
 
-<p style="text-align:center;color:#777">
-ROS HARIKI V2 © 2026
-</p>
-
+<p style="text-align:center;color:#888">ROS HARIKI V2 © 2026</p>
 <script>
-function toggle(btn) {
-  const on = btn.textContent === "OFF";
-  btn.textContent = on ? "ON" : "OFF";
-  btn.classList.toggle("active",on);
+function toggle(b){
+let on=b.textContent==="OFF";
+b.textContent=on?"ON":"OFF";
+b.classList.toggle("active",on);
 }
 </script>
-
 </body>
 </html>
+
